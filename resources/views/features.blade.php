@@ -1,0 +1,850 @@
+@extends('layouts.app')
+
+@section('title','features page')
+
+@section('description','features page description')
+
+
+@section('breadcums','Features')
+@section('breadcums-heading','Features Details')
+
+@section('content')
+
+<!-- Features Section -->
+    <section id="features" class="features section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Features</span>
+        <h2>Features</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="tabs-wrapper">
+          <ul class="nav nav-tabs" data-aos="fade-up" data-aos-delay="100">
+
+            <li class="nav-item">
+              <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#features-tab-1">
+                <div class="tab-icon">
+                  <i class="bi bi-rocket-takeoff"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Innovation</h5>
+                  <span>Cutting-edge solutions</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-2">
+                <div class="tab-icon">
+                  <i class="bi bi-shield-shaded"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Security</h5>
+                  <span>Advanced protection</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-3">
+                <div class="tab-icon">
+                  <i class="bi bi-lightning-charge"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Performance</h5>
+                  <span>Lightning fast speed</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+            <li class="nav-item">
+              <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-4">
+                <div class="tab-icon">
+                  <i class="bi bi-heart-pulse"></i>
+                </div>
+                <div class="tab-content">
+                  <h5>Support</h5>
+                  <span>24/7 assistance</span>
+                </div>
+              </a>
+            </li><!-- End tab nav item -->
+
+          </ul>
+
+          <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="tab-pane fade active show" id="features-tab-1">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-rocket-takeoff"></i>
+                    </div>
+                    <h3>Innovation Excellence</h3>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque ipsa quae ab illo inventore veritatis.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Excepteur sint occaecat cupidatat non proident</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Sunt in culpa qui officia deserunt mollit anim</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>At vero eos et accusamus et iusto odio</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Et harum quidem rerum facilis est et expedita</span>
+                      </div>
+                    </div>
+
+                    <div class="stats-row">
+                      <div class="stat-item">
+                        <div class="stat-number">99%</div>
+                        <div class="stat-label">Uptime</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Users</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
+                      </div>
+                    </div>
+
+                    <a href="#" class="btn-primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="assets/img/features/features-4.webp" alt="" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-graph-up-arrow"></i>
+                        <div class="card-content">
+                          <span>Performance</span>
+                          <strong>+85% Improvement</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+            <div class="tab-pane fade" id="features-tab-2">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-shield-shaded"></i>
+                    </div>
+                    <h3>Advanced Security</h3>
+                    <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet consectetur adipisci velit sed quia non numquam eius modi tempora incidunt ut labore.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Temporibus autem quibusdam et aut officiis</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Nam libero tempore cum soluta nobis</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Itaque earum rerum hic tenetur a sapiente</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Quis autem vel eum iure reprehenderit qui</span>
+                      </div>
+                    </div>
+
+                    <div class="stats-row">
+                      <div class="stat-item">
+                        <div class="stat-number">256-bit</div>
+                        <div class="stat-label">Encryption</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">ISO</div>
+                        <div class="stat-label">Certified</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">GDPR</div>
+                        <div class="stat-label">Compliant</div>
+                      </div>
+                    </div>
+
+                    <a href="#" class="btn-primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="assets/img/features/features-2.webp" alt="" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-shield-check"></i>
+                        <div class="card-content">
+                          <span>Security</span>
+                          <strong>Military Grade</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+            <div class="tab-pane fade" id="features-tab-3">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <h3>Lightning Performance</h3>
+                    <p>Ut enim ad minima veniam quis nostrum exercitationem ullam corporis suscipit laboriosam nisi ut aliquid ex ea commodi consequatur quis autem vel.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Duis aute irure dolor in reprehenderit in voluptate</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Excepteur sint occaecat cupidatat non proident</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Sunt in culpa qui officia deserunt mollit</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Sed ut perspiciatis unde omnis iste natus</span>
+                      </div>
+                    </div>
+
+                    <div class="stats-row">
+                      <div class="stat-item">
+                        <div class="stat-number">0.5s</div>
+                        <div class="stat-label">Load Time</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Optimized</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">CDN</div>
+                        <div class="stat-label">Global</div>
+                      </div>
+                    </div>
+
+                    <a href="#" class="btn-primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="assets/img/features/features-6.webp" alt="" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-speedometer2"></i>
+                        <div class="card-content">
+                          <span>Speed</span>
+                          <strong>Ultra Fast</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+            <div class="tab-pane fade" id="features-tab-4">
+              <div class="row align-items-center">
+
+                <div class="col-lg-5">
+                  <div class="content-wrapper">
+                    <div class="icon-badge">
+                      <i class="bi bi-heart-pulse"></i>
+                    </div>
+                    <h3>Premium Support</h3>
+                    <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+
+                    <div class="feature-grid">
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Neque porro quisquam est qui dolorem ipsum</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Quia dolor sit amet consectetur adipisci velit</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Sed quia non numquam eius modi tempora</span>
+                      </div>
+                      <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Incidunt ut labore et dolore magnam aliquam</span>
+                      </div>
+                    </div>
+
+                    <div class="stats-row">
+                      <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Available</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">2min</div>
+                        <div class="stat-label">Response</div>
+                      </div>
+                      <div class="stat-item">
+                        <div class="stat-number">Expert</div>
+                        <div class="stat-label">Team</div>
+                      </div>
+                    </div>
+
+                    <a href="#" class="btn-primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  <div class="visual-content">
+                    <div class="main-image">
+                      <img src="assets/img/features/features-1.webp" alt="" class="img-fluid">
+                      <div class="floating-card">
+                        <i class="bi bi-headset"></i>
+                        <div class="card-content">
+                          <span>Support</span>
+                          <strong>Always Here</strong>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div><!-- End tab content item -->
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features Section -->
+
+      <!-- Features Cards Section -->
+    <section id="features-cards" class="features-cards section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <!-- First row with two larger cards -->
+          <div class="col-lg-6" data-aos="flip-left" data-aos-delay="100">
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="bi bi-shield-lock"></i>
+              </div>
+              <h3>Strategic Business Intelligence</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo. Aenean commodo ligula eget dolor.</p>
+              <ul class="feature-list">
+                <li><i class="bi bi-check-circle"></i> Real-time data analytics</li>
+                <li><i class="bi bi-check-circle"></i> Automated reporting systems</li>
+              </ul>
+              <a href="#" class="read-more">Business Solutions <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="flip-left" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="icon-box">
+                <i class="bi bi-shield"></i>
+              </div>
+              <h3>Enterprise Security Framework</h3>
+              <p>Maecenas tempus, tellus eget condimentum rhoncus, sem quam semper libero, sit amet adipiscing sem neque sed ipsum. Nam quam nunc, blandit vel, luctus pulvinar, hendrerit id, lorem.</p>
+              <ul class="feature-list">
+                <li><i class="bi bi-check-circle"></i> Advanced encryption protocols</li>
+                <li><i class="bi bi-check-circle"></i> Multi-factor authentication</li>
+              </ul>
+              <a href="#" class="read-more">Security Details <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Second row with four smaller cards -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="compliance-card">
+              <h4>Cloud Integration</h4>
+              <p class="status in-progress">In Development</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="compliance-card">
+              <h4>Data Management</h4>
+              <p class="status compliant">Implemented</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="compliance-card">
+              <h4>Process Automation</h4>
+              <p class="status compliant">Implemented</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="compliance-card">
+              <h4>AI Solutions</h4>
+              <p class="status planned">Scheduled</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features Cards Section -->
+
+    <!-- Features 2 Section -->
+    <section id="features-2" class="features-2 section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="150">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="bi bi-app-indicator"></i>
+              </div>
+              <h3>Intuitive Dashboard Interface</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam.</p>
+              <ul class="feature-benefits">
+                <li><i class="bi bi-check-circle-fill"></i> Real-time data visualization</li>
+                <li><i class="bi bi-check-circle-fill"></i> Customizable widgets</li>
+                <li><i class="bi bi-check-circle-fill"></i> Interactive reports</li>
+              </ul>
+              <div class="feature-image">
+                <img src="assets/img/features/features-1.webp" alt="Dashboard Interface" class="img-fluid" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card highlighted">
+              <div class="feature-icon">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <h3>Advanced Analytics Tools</h3>
+              <p>Mauris blandit aliquet elit eget tincidunt nibh pulvinar a cras ultricies ligula sed magna dictum porta mauris blandit aliquet elit eget tincidunt.</p>
+              <ul class="feature-benefits">
+                <li><i class="bi bi-check-circle-fill"></i> Predictive analysis</li>
+                <li><i class="bi bi-check-circle-fill"></i> Custom reporting</li>
+                <li><i class="bi bi-check-circle-fill"></i> Data exploration</li>
+              </ul>
+              <div class="feature-image">
+                <img src="assets/img/features/features-2.webp" alt="Analytics Tools" class="img-fluid" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="250">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h3>Enterprise-Grade Security</h3>
+              <p>Nulla porttitor accumsan tincidunt praesent sapien massa convallis a pellentesque nec egestas non nisi proin eget tortor risus donec sollicitudin.</p>
+              <ul class="feature-benefits">
+                <li><i class="bi bi-check-circle-fill"></i> End-to-end encryption</li>
+                <li><i class="bi bi-check-circle-fill"></i> Advanced access control</li>
+                <li><i class="bi bi-check-circle-fill"></i> Compliance monitoring</li>
+              </ul>
+              <div class="feature-image">
+                <img src="assets/img/features/features-3.webp" alt="Security Features" class="img-fluid" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-testimonial" data-aos="fade-up" data-aos-delay="300">
+          <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="zoom-in">
+              <div class="testimonial-image">
+                <img src="assets/img/features/features-4.webp" alt="Testimonial" class="img-fluid">
+              </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="testimonial-content">
+                <div class="quote-icon">
+                  <i class="bi bi-quote"></i>
+                </div>
+                <p>Curabitur arcu erat accumsan id imperdiet et porttitor at sem. Vivamus magna justo lacinia eget consectetur sed convallis at tellus. Curabitur aliquet quam id dui posuere blandit.</p>
+                <div class="testimonial-author">
+                  <h4>Jennifer Austin</h4>
+                  <span>Product Director at TechCorp</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features 2 Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-lg-center">
+          <div class="col-lg-5 order-lg-2" data-aos="fade-left" data-aos-delay="200">
+            <div class="image-wrapper position-relative">
+              <div class="floating-card">
+                <i class="bi bi-shield-lock"></i>
+                <h4>Advanced Security Solutions</h4>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+              </div>
+              <img src="assets/img/misc/misc-6.webp" alt="Security Solutions" class="img-fluid main-image">
+            </div>
+          </div>
+
+          <div class="col-lg-6 offset-lg-1 order-lg-1" data-aos="fade-right" data-aos-delay="100">
+            <div class="content-area">
+              <h2>Transform Your Business with Cutting-Edge Technology</h2>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+
+              <ul class="feature-list">
+                <li>
+                  <i class="bi bi-check"></i>
+                  <span>Streamline operations and enhance productivity</span>
+                </li>
+                <li>
+                  <i class="bi bi-check"></i>
+                  <span>Achieve remarkable cost savings and efficiency gains</span>
+                </li>
+                <li>
+                  <i class="bi bi-check"></i>
+                  <span>Scale your business resources intelligently</span>
+                </li>
+              </ul>
+
+              <div class="cta-wrapper">
+                <a href="#" class="btn btn-cta">Start Your Journey</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/clients/clients-1.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-2.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-3.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-4.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-5.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-6.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-7.webp" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/clients-8.webp" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <span class="description-title">Testimonials</span>
+        <h2>Testimonials</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="testimonial-masonry">
+
+          <div class="testimonial-item" data-aos="fade-up">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Implementing innovative strategies has revolutionized our approach to market challenges and competitive positioning.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-f-7.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Rachel Bennett</h3>
+                  <span class="position">Strategy Director</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item highlight" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Exceptional service delivery and innovative solutions have transformed our business operations, leading to remarkable growth and enhanced customer satisfaction across all touchpoints.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-m-7.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Daniel Morgan</h3>
+                  <span class="position">Chief Innovation Officer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Strategic partnership has enabled seamless digital transformation and operational excellence.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-f-8.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Emma Thompson</h3>
+                  <span class="position">Digital Lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Professional expertise and dedication have significantly improved our project delivery timelines and quality metrics.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-m-8.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Christopher Lee</h3>
+                  <span class="position">Technical Director</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item highlight" data-aos="fade-up" data-aos-delay="400">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Collaborative approach and industry expertise have revolutionized our product development cycle, resulting in faster time-to-market and increased customer engagement levels.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-f-9.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Olivia Carter</h3>
+                  <span class="position">Product Manager</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-item" data-aos="fade-up" data-aos-delay="500">
+            <div class="testimonial-content">
+              <div class="quote-pattern">
+                <i class="bi bi-quote"></i>
+              </div>
+              <p>Innovative approach to user experience design has significantly enhanced our platform's engagement metrics and customer retention rates.</p>
+              <div class="client-info">
+                <div class="client-image">
+                  <img src="assets/img/person/person-m-13.webp" alt="Client">
+                </div>
+                <div class="client-details">
+                  <h3>Nathan Brooks</h3>
+                  <span class="position">UX Director</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="main-headline">Driving Excellence Through Innovation</h3>
+            <p class="main-description">Vestibulum rutrum quam vitae fringilla tincidunt. Suspendisse nec tortor urna. Ut laoreet sodales nisi, quis iaculis nulla iaculis vitae.</p>
+
+            <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="300">
+              <div class="achievement-content">
+                <div class="achievement-icon">
+                  <i class="bi bi-trophy-fill"></i>
+                </div>
+                <div class="achievement-details">
+                  <div class="achievement-title">Industry Leader</div>
+                  <div class="achievement-subtitle">Recognized by 85+ industry experts</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="row g-4">
+            <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="bi bi-people-fill"></i>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">
+                    <span data-purecounter-start="0" data-purecounter-end="285" data-purecounter-duration="2" class="purecounter"></span>K+
+                  </div>
+                  <div class="stat-label">Happy Customers</div>
+                  <div class="stat-growth">
+                    <i class="bi bi-arrow-up"></i>
+                    <span>+12% this year</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="stat-item featured">
+                <div class="stat-icon">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">
+                    <span data-purecounter-start="0" data-purecounter-end="98.5" data-purecounter-duration="2" class="purecounter"></span>%
+                  </div>
+                  <div class="stat-label">Success Rate</div>
+                  <div class="stat-growth">
+                    <i class="bi bi-arrow-up"></i>
+                    <span>+5% improvement</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="bi bi-award-fill"></i>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">
+                    <span data-purecounter-start="0" data-purecounter-end="47" data-purecounter-duration="2" class="purecounter"></span>
+                  </div>
+                  <div class="stat-label">Awards Won</div>
+                  <div class="stat-growth">
+                    <i class="bi bi-arrow-up"></i>
+                    <span>+8 this quarter</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-3 col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-item">
+                <div class="stat-icon">
+                  <i class="bi bi-globe"></i>
+                </div>
+                <div class="stat-content">
+                  <div class="stat-number">
+                    <span data-purecounter-start="0" data-purecounter-end="156" data-purecounter-duration="2" class="purecounter"></span>
+                  </div>
+                  <div class="stat-label">Global Partners</div>
+                  <div class="stat-growth">
+                    <i class="bi bi-arrow-up"></i>
+                    <span>+23 new partners</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+
+@endsection
